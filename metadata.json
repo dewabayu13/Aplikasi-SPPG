@@ -1,0 +1,6 @@
+{
+  "name": "SPPG SuperApp",
+  "description": "Sistem Administrasi Terpadu Satuan Pelayanan Pemenuhan Gizi (BGN) meliputi Gizi, Logistik, Keuangan, dan Pelaporan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
